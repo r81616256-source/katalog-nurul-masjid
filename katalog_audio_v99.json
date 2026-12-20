@@ -1,0 +1,84 @@
+{
+  "murottal": [],
+  "sholawat": [],
+  "doa": [],
+  "dzikir": [],
+  "adzan": [],
+  "adzan_subuh": [],
+  "tarhim": [],
+  "iqomah": [],
+  "sirine": [],
+  "asmaul_husna": [],
+  "doa_adzan": [],
+  "ceramah": [],
+  "lainnya": [],
+  "_sinkronAdminV99": {
+    "versi": 4,
+    "diperbaruiMs": 1797799546701,
+    "jedaSemuaRutinanAdmin": false,
+    "kontrolPusat": {
+      "s_arham": "ikuti",
+      "s_murottal": "ikuti",
+      "s_asmaul": "ikuti",
+      "s_tarhim": "ikuti",
+      "s_tarhim_subuh": "ikuti",
+      "s_tarhim_dzuhur": "ikuti",
+      "s_tarhim_ashar": "ikuti",
+      "s_tarhim_maghrib": "ikuti",
+      "s_tarhim_isya": "ikuti",
+      "s_adzan": "ikuti",
+      "s_doa_adzan": "ikuti",
+      "s_jam": "ikuti",
+      "s_dzikir_pagi": "ikuti",
+      "s_dzikir_petang": "ikuti",
+      "s_imsak": "ikuti",
+      "s_istiwa": "ikuti",
+      "s_bedug_kampung": "ikuti",
+      "s_pujian_iqomah": "ikuti",
+      "jedaPusat": "ikuti",
+      "volumeAdaptifMalam": "ikuti",
+      "jamTenangAktif": "ikuti",
+      "waktuMurottal": 0,
+      "waktuArham": 0,
+      "waktuTarhim": 0,
+      "waktuAsmaul": 0,
+      "jamSlotDzikirSore": 0,
+      "paketMurottal": "",
+      "modeRamadhanPusat": {
+        "aktif": false,
+        "tanggalMulai": "",
+        "tanggalSelesai": ""
+      }
+    },
+    "infoPembaruan": {
+      "aktif": false,
+      "versi": "",
+      "pesan": "",
+      "tautan": ""
+    },
+    "pengumuman": {
+      "id": "",
+      "aktif": false,
+      "judul": "",
+      "pesan": "",
+      "tanggalSelesai": "",
+      "diperbaruiMs": 0
+    },
+    "jamPerJam": {
+      "aktif": false,
+      "mode": "pilihan",
+      "pilihan": [
+        6,
+        9,
+        12,
+        15,
+        18,
+        21
+      ],
+      "heningMulai": 22,
+      "heningSelesai": 4
+    },
+    "jadwalRutinan": [],
+    "profilKhusus": {}
+  }
+}
