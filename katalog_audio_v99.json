@@ -14,7 +14,7 @@
   "lainnya": [],
   "_sinkronAdminV99": {
     "versi": 4,
-    "diperbaruiMs": 1797799546701,
+    "diperbaruiMs": 1797802655654,
     "jedaSemuaRutinanAdmin": false,
     "kontrolPusat": {
       "s_arham": "ikuti",
@@ -63,20 +63,6 @@
       "pesan": "",
       "tanggalSelesai": "",
       "diperbaruiMs": 0
-    },
-    "jamPerJam": {
-      "aktif": false,
-      "mode": "pilihan",
-      "pilihan": [
-        6,
-        9,
-        12,
-        15,
-        18,
-        21
-      ],
-      "heningMulai": 22,
-      "heningSelesai": 4
     },
     "jadwalRutinan": [],
     "profilKhusus": {}
