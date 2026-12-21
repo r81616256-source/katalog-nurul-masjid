@@ -4,15 +4,7 @@
   "rotasi_dzuhur_juz30": [],
   "tarhim_bergantian": [],
   "dzikir_sore": [],
-  "pujian_vokal_murni": [
-    {
-      "id": "arc_1797828396078",
-      "nama": "Muammar-Ilaahiilastu.wavfathulwahhab.blogspot.com1",
-      "judul": "Muammar-Ilaahiilastu.wavfathulwahhab.blogspot.com1",
-      "url": "https:\/\/archive.org\/download\/KompilasiMp3SholawatMuammarZa\/Muammar-Ilaahiilastu.wavfathulwahhab.blogspot.com1.ogg",
-      "wajibOffline": false
-    }
-  ],
+  "pujian_vokal_murni": [],
   "ratib_haddad": [],
   "tahajud_sepertiga_malam": [],
   "ramadhan_hari_raya": [],
@@ -22,35 +14,35 @@
   "ceramah_kajian": [],
   "_sinkronAdminV99": {
     "versi": 4,
-    "diperbaruiMs": 1797853230577,
+    "diperbaruiMs": 1797870743770,
     "jedaSemuaRutinanAdmin": false,
     "kontrolPusat": {
-      "s_arham": "nonaktif",
-      "s_murottal": "aktif",
-      "s_asmaul": "nonaktif",
-      "s_tarhim": "aktif",
+      "s_arham": "ikuti",
+      "s_murottal": "ikuti",
+      "s_asmaul": "ikuti",
+      "s_tarhim": "ikuti",
       "s_tarhim_subuh": "ikuti",
       "s_tarhim_dzuhur": "ikuti",
-      "s_tarhim_ashar": "aktif",
-      "s_tarhim_maghrib": "nonaktif",
+      "s_tarhim_ashar": "ikuti",
+      "s_tarhim_maghrib": "ikuti",
       "s_tarhim_isya": "ikuti",
       "s_adzan": "ikuti",
-      "s_doa_adzan": "aktif",
+      "s_doa_adzan": "ikuti",
       "s_jam": "ikuti",
       "s_dzikir_pagi": "ikuti",
       "s_dzikir_petang": "ikuti",
       "s_imsak": "ikuti",
-      "s_istiwa": "nonaktif",
-      "s_bedug_kampung": "nonaktif",
-      "s_pujian_iqomah": "nonaktif",
-      "jedaPusat": "nonaktif",
-      "volumeAdaptifMalam": "aktif",
-      "jamTenangAktif": "aktif",
-      "waktuMurottal": 30,
+      "s_istiwa": "ikuti",
+      "s_bedug_kampung": "ikuti",
+      "s_pujian_iqomah": "ikuti",
+      "jedaPusat": "ikuti",
+      "volumeAdaptifMalam": "ikuti",
+      "jamTenangAktif": "ikuti",
+      "waktuMurottal": 0,
       "waktuArham": 0,
-      "waktuTarhim": 5,
+      "waktuTarhim": 0,
       "waktuAsmaul": 0,
-      "jamSlotDzikirSore": 16,
+      "jamSlotDzikirSore": 0,
       "paketMurottal": "",
       "modeRamadhanPusat": {
         "aktif": false,
@@ -72,7 +64,38 @@
       "tanggalSelesai": "",
       "diperbaruiMs": 0
     },
-    "jadwalRutinan": [],
+    "jadwalRutinan": [
+      {
+        "id": "bebas_1797870176055",
+        "nama": "Doa Sebelum Tidur",
+        "aktif": true,
+        "modeWaktu": "jam",
+        "jam": "00:06",
+        "jamSelesai": "",
+        "jangkarWaktu": "maghrib",
+        "arah": "sebelum",
+        "offsetMenit": 0,
+        "batasDurasiMenit": 0,
+        "volumePersen": 0,
+        "fadeOutDetik": 3,
+        "hari": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "rantaiAudio": [
+          {
+            "tipe": "url",
+            "url": "https:\/\/archive.org\/download\/SaAdAlGhomidi26DoaSebelumTidur\/Sa_ad%20Al%20Ghomidi%20-%2026%20doa%20sebelum%20tidur.ogg",
+            "judul": "Sa ad Al Ghomidi - 26 doa sebelum tidur"
+          }
+        ]
+      }
+    ],
     "profilKhusus": {}
   }
 }
