@@ -22,7 +22,7 @@
   "ceramah_kajian": [],
   "_sinkronAdminV99": {
     "versi": 4,
-    "diperbaruiMs": 1797852776278,
+    "diperbaruiMs": 1797853230577,
     "jedaSemuaRutinanAdmin": false,
     "kontrolPusat": {
       "s_arham": "nonaktif",
@@ -72,68 +72,7 @@
       "tanggalSelesai": "",
       "diperbaruiMs": 0
     },
-    "jadwalRutinan": [
-      {
-        "id": "kalk1_1797850748464",
-        "nama": "Pra-Maghrib (Murottal \/ Sholawat)",
-        "aktif": true,
-        "modeWaktu": "jam",
-        "jam": "17:15",
-        "jamSelesai": "17:35",
-        "jangkarWaktu": "maghrib",
-        "arah": "sebelum",
-        "offsetMenit": 27,
-        "batasDurasiMenit": 20,
-        "volumePersen": 0,
-        "fadeOutDetik": 3,
-        "hari": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          6
-        ],
-        "rantaiAudio": [
-          {
-            "tipe": "url",
-            "url": "https:\/\/archive.org\/download\/KompilasiMp3SholawatMuammarZa\/Muammar-Ilaahiilastu.wavfathulwahhab.blogspot.com1.ogg",
-            "judul": "Muammar-Ilaahiilastu.wavfathulwahhab.blogspot.com1"
-          }
-        ]
-      },
-      {
-        "id": "kalk2_1797850748465",
-        "nama": "Pra-Maghrib (Tarhim Penutup)",
-        "aktif": true,
-        "modeWaktu": "jam",
-        "jam": "17:35",
-        "jamSelesai": "17:41",
-        "jangkarWaktu": "maghrib",
-        "arah": "sebelum",
-        "offsetMenit": 7,
-        "batasDurasiMenit": 6,
-        "volumePersen": 0,
-        "fadeOutDetik": 3,
-        "hari": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          6
-        ],
-        "rantaiAudio": [
-          {
-            "tipe": "aset",
-            "aset": "audio\/Tarhim Mahmud Al Hussary.ogg",
-            "judul": "Tarhim Syaikh Mahmud Al-Hushari"
-          }
-        ]
-      }
-    ],
+    "jadwalRutinan": [],
     "profilKhusus": {}
   }
 }
