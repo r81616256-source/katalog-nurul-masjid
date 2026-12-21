@@ -22,7 +22,7 @@
   "ceramah_kajian": [],
   "_sinkronAdminV99": {
     "versi": 4,
-    "diperbaruiMs": 1797848735573,
+    "diperbaruiMs": 1797851247927,
     "jedaSemuaRutinanAdmin": false,
     "kontrolPusat": {
       "s_arham": "nonaktif",
@@ -74,15 +74,15 @@
     },
     "jadwalRutinan": [
       {
-        "id": "kalk1_1797848145534",
+        "id": "kalk1_1797850748464",
         "nama": "Pra-Maghrib (Murottal \/ Sholawat)",
         "aktif": true,
-        "modeWaktu": "relatif",
-        "jam": "17:14",
-        "jamSelesai": "17:34",
+        "modeWaktu": "jam",
+        "jam": "17:15",
+        "jamSelesai": "17:35",
         "jangkarWaktu": "maghrib",
         "arah": "sebelum",
-        "offsetMenit": 28,
+        "offsetMenit": 27,
         "batasDurasiMenit": 20,
         "volumePersen": 0,
         "fadeOutDetik": 3,
@@ -104,16 +104,16 @@
         ]
       },
       {
-        "id": "kalk2_1797848145536",
+        "id": "kalk2_1797850748465",
         "nama": "Pra-Maghrib (Tarhim Penutup)",
         "aktif": true,
-        "modeWaktu": "relatif",
-        "jam": "17:34",
+        "modeWaktu": "jam",
+        "jam": "17:35",
         "jamSelesai": "17:41",
         "jangkarWaktu": "maghrib",
         "arah": "sebelum",
-        "offsetMenit": 8,
-        "batasDurasiMenit": 7,
+        "offsetMenit": 7,
+        "batasDurasiMenit": 6,
         "volumePersen": 0,
         "fadeOutDetik": 3,
         "hari": [
