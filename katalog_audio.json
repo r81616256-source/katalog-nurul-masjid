@@ -1,1 +1,139 @@
-{}
+{
+  "qari_hd_lawas": [],
+  "rotasi_pagi_dhuha": [],
+  "rotasi_dzuhur_juz30": [],
+  "tarhim_bergantian": [],
+  "dzikir_sore": [],
+  "pujian_vokal_murni": [
+    {
+      "id": "arc_1797828396078",
+      "nama": "Muammar-Ilaahiilastu.wavfathulwahhab.blogspot.com1",
+      "judul": "Muammar-Ilaahiilastu.wavfathulwahhab.blogspot.com1",
+      "url": "https:\/\/archive.org\/download\/KompilasiMp3SholawatMuammarZa\/Muammar-Ilaahiilastu.wavfathulwahhab.blogspot.com1.ogg",
+      "wajibOffline": false
+    }
+  ],
+  "ratib_haddad": [],
+  "tahajud_sepertiga_malam": [],
+  "ramadhan_hari_raya": [],
+  "efek_modern": [],
+  "adzan_subuh": [],
+  "adzan_umum": [],
+  "ceramah_kajian": [],
+  "_sinkronAdminV99": {
+    "versi": 4,
+    "diperbaruiMs": 1797848735573,
+    "jedaSemuaRutinanAdmin": false,
+    "kontrolPusat": {
+      "s_arham": "nonaktif",
+      "s_murottal": "aktif",
+      "s_asmaul": "nonaktif",
+      "s_tarhim": "aktif",
+      "s_tarhim_subuh": "ikuti",
+      "s_tarhim_dzuhur": "ikuti",
+      "s_tarhim_ashar": "aktif",
+      "s_tarhim_maghrib": "ikuti",
+      "s_tarhim_isya": "ikuti",
+      "s_adzan": "aktif",
+      "s_doa_adzan": "aktif",
+      "s_jam": "ikuti",
+      "s_dzikir_pagi": "ikuti",
+      "s_dzikir_petang": "ikuti",
+      "s_imsak": "ikuti",
+      "s_istiwa": "nonaktif",
+      "s_bedug_kampung": "nonaktif",
+      "s_pujian_iqomah": "nonaktif",
+      "jedaPusat": "nonaktif",
+      "volumeAdaptifMalam": "aktif",
+      "jamTenangAktif": "aktif",
+      "waktuMurottal": 30,
+      "waktuArham": 0,
+      "waktuTarhim": 5,
+      "waktuAsmaul": 0,
+      "jamSlotDzikirSore": 16,
+      "paketMurottal": "",
+      "modeRamadhanPusat": {
+        "aktif": false,
+        "tanggalMulai": "",
+        "tanggalSelesai": ""
+      }
+    },
+    "infoPembaruan": {
+      "aktif": false,
+      "versi": "",
+      "pesan": "",
+      "tautan": ""
+    },
+    "pengumuman": {
+      "id": "",
+      "aktif": false,
+      "judul": "",
+      "pesan": "",
+      "tanggalSelesai": "",
+      "diperbaruiMs": 0
+    },
+    "jadwalRutinan": [
+      {
+        "id": "kalk1_1797848145534",
+        "nama": "Pra-Maghrib (Murottal \/ Sholawat)",
+        "aktif": true,
+        "modeWaktu": "relatif",
+        "jam": "17:14",
+        "jamSelesai": "17:34",
+        "jangkarWaktu": "maghrib",
+        "arah": "sebelum",
+        "offsetMenit": 28,
+        "batasDurasiMenit": 20,
+        "volumePersen": 0,
+        "fadeOutDetik": 3,
+        "hari": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "rantaiAudio": [
+          {
+            "tipe": "url",
+            "url": "https:\/\/archive.org\/download\/KompilasiMp3SholawatMuammarZa\/Muammar-Ilaahiilastu.wavfathulwahhab.blogspot.com1.ogg",
+            "judul": "Muammar-Ilaahiilastu.wavfathulwahhab.blogspot.com1"
+          }
+        ]
+      },
+      {
+        "id": "kalk2_1797848145536",
+        "nama": "Pra-Maghrib (Tarhim Penutup)",
+        "aktif": true,
+        "modeWaktu": "relatif",
+        "jam": "17:34",
+        "jamSelesai": "17:41",
+        "jangkarWaktu": "maghrib",
+        "arah": "sebelum",
+        "offsetMenit": 8,
+        "batasDurasiMenit": 7,
+        "volumePersen": 0,
+        "fadeOutDetik": 3,
+        "hari": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "rantaiAudio": [
+          {
+            "tipe": "aset",
+            "aset": "audio\/Tarhim Mahmud Al Hussary.ogg",
+            "judul": "Tarhim Syaikh Mahmud Al-Hushari"
+          }
+        ]
+      }
+    ],
+    "profilKhusus": {}
+  }
+}
