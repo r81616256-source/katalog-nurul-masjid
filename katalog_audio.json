@@ -22,7 +22,7 @@
   "ceramah_kajian": [],
   "_sinkronAdminV99": {
     "versi": 4,
-    "diperbaruiMs": 1797851247927,
+    "diperbaruiMs": 1797852776278,
     "jedaSemuaRutinanAdmin": false,
     "kontrolPusat": {
       "s_arham": "nonaktif",
@@ -32,9 +32,9 @@
       "s_tarhim_subuh": "ikuti",
       "s_tarhim_dzuhur": "ikuti",
       "s_tarhim_ashar": "aktif",
-      "s_tarhim_maghrib": "ikuti",
+      "s_tarhim_maghrib": "nonaktif",
       "s_tarhim_isya": "ikuti",
-      "s_adzan": "aktif",
+      "s_adzan": "ikuti",
       "s_doa_adzan": "aktif",
       "s_jam": "ikuti",
       "s_dzikir_pagi": "ikuti",
