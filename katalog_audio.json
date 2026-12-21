@@ -3,7 +3,15 @@
   "rotasi_pagi_dhuha": [],
   "rotasi_dzuhur_juz30": [],
   "tarhim_bergantian": [],
-  "dzikir_sore": [],
+  "dzikir_sore": [
+    {
+      "id": "arc_1797872187504",
+      "nama": "26 doa sebelum tidur",
+      "judul": "26 doa sebelum tidur",
+      "url": "https:\/\/archive.org\/download\/SaAdAlGhomidi26DoaSebelumTidur\/Sa_ad%20Al%20Ghomidi%20-%2026%20doa%20sebelum%20tidur.mp3",
+      "wajibOffline": false
+    }
+  ],
   "pujian_vokal_murni": [],
   "ratib_haddad": [],
   "tahajud_sepertiga_malam": [],
@@ -14,7 +22,7 @@
   "ceramah_kajian": [],
   "_sinkronAdminV99": {
     "versi": 4,
-    "diperbaruiMs": 1797870871027,
+    "diperbaruiMs": 1797872293086,
     "jedaSemuaRutinanAdmin": false,
     "kontrolPusat": {
       "s_arham": "ikuti",
