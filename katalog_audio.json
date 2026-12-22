@@ -22,7 +22,7 @@
   "ceramah_kajian": [],
   "_sinkronAdminV99": {
     "versi": 4,
-    "diperbaruiMs": 1797872293086,
+    "diperbaruiMs": 1797907951087,
     "jedaSemuaRutinanAdmin": false,
     "kontrolPusat": {
       "s_arham": "ikuti",
@@ -74,18 +74,22 @@
     },
     "jadwalRutinan": [
       {
-        "id": "bebas_1797870176055",
-        "nama": "Doa Sebelum Tidur",
+        "id": "rut_1797907774112",
+        "nama": "Rangkaian doa.",
         "aktif": true,
         "modeWaktu": "jam",
-        "jam": "00:06",
-        "jamSelesai": "",
+        "jam": "10:01",
+        "jamSelesai": "10:04",
         "jangkarWaktu": "maghrib",
         "arah": "sebelum",
-        "offsetMenit": 0,
-        "batasDurasiMenit": 0,
+        "offsetMenit": 15,
         "volumePersen": 0,
         "fadeOutDetik": 3,
+        "batasDurasiMenit": 3,
+        "teksPengantar": "",
+        "tipePengumumanTeks": false,
+        "tanggalMulai": "",
+        "tanggalSelesai": "",
         "hari": [
           0,
           1,
@@ -98,8 +102,21 @@
         "rantaiAudio": [
           {
             "tipe": "url",
-            "url": "https:\/\/archive.org\/download\/SaAdAlGhomidi26DoaSebelumTidur\/Sa_ad%20Al%20Ghomidi%20-%2026%20doa%20sebelum%20tidur.ogg",
-            "judul": "Sa ad Al Ghomidi - 26 doa sebelum tidur"
+            "url": "https:\/\/www.hisnmuslim.com\/audio\/ar\/79.mp3",
+            "judul": "Sayyidul Istighfar (Hisnul Muslim)"
+          },
+          {
+            "tipe": "url",
+            "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/001.mp3",
+            "judul": "QS. Al-Fatihah (Syekh Mishary Rashid Al-Afasy)"
+          },
+          {
+            "tipe": "everyayah",
+            "judul": "QS. Ali 'Imran Ayat 1 sampai 4 (Syekh Mishary Rashid Al-Afasy)",
+            "surah": 3,
+            "ayatMulai": 1,
+            "ayatSelesai": 4,
+            "qari": "Alafasy_128kbps"
           }
         ]
       }
