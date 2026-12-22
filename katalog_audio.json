@@ -22,7 +22,7 @@
   "ceramah_kajian": [],
   "_sinkronAdminV99": {
     "versi": 4,
-    "diperbaruiMs": 1797950752118,
+    "diperbaruiMs": 1797951183732,
     "jedaSemuaRutinanAdmin": false,
     "kontrolPusat": {
       "s_arham": "aktif",
@@ -79,6 +79,11 @@
       "diperbaruiMs": 0
     },
     "jadwalRutinan": [],
-    "profilKhusus": {}
+    "profilKhusus": {
+      "MASRAGIL": {
+        "nama": "masjid alfalah",
+        "jadwalRutinan": []
+      }
+    }
   }
 }
