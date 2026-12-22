@@ -22,7 +22,7 @@
   "ceramah_kajian": [],
   "_sinkronAdminV99": {
     "versi": 4,
-    "diperbaruiMs": 1797908715385,
+    "diperbaruiMs": 1797949871911,
     "jedaSemuaRutinanAdmin": false,
     "kontrolPusat": {
       "s_arham": "ikuti",
@@ -50,13 +50,19 @@
       "waktuArham": 0,
       "waktuTarhim": 0,
       "waktuAsmaul": 0,
-      "jamSlotDzikirSore": 0,
-      "paketMurottal": "",
+      "jamSlotDzikirSore": 16,
+      "paketMurottal": "juz30",
       "modeRamadhanPusat": {
         "aktif": false,
         "tanggalMulai": "",
         "tanggalSelesai": ""
-      }
+      },
+      "s_preterbit": "ikuti",
+      "s_terbit": "ikuti",
+      "s_dhuha": "ikuti",
+      "s_jumat": "ikuti",
+      "s_tahajud": "ikuti",
+      "jamSlotPagiDhuha": "06:15"
     },
     "infoPembaruan": {
       "aktif": false,
