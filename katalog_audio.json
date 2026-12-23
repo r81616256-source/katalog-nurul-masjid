@@ -29,12 +29,12 @@
   "ceramah_kajian": [],
   "_sinkronAdminV99": {
     "versi": 4,
-    "diperbaruiMs": 1798000890715,
+    "diperbaruiMs": 1798013431855,
     "jedaSemuaRutinanAdmin": false,
     "kontrolPusat": {
       "s_arham": "aktif",
       "s_murottal": "aktif",
-      "s_asmaul": "aktif",
+      "s_asmaul": "nonaktif",
       "s_tarhim": "aktif",
       "s_tarhim_subuh": "ikuti",
       "s_tarhim_dzuhur": "aktif",
@@ -43,7 +43,7 @@
       "s_tarhim_isya": "aktif",
       "s_adzan": "aktif",
       "s_doa_adzan": "aktif",
-      "s_jam": "nonaktif",
+      "s_jam": "aktif",
       "s_dzikir_pagi": "aktif",
       "s_dzikir_petang": "aktif",
       "s_imsak": "aktif",
@@ -57,7 +57,7 @@
       "waktuArham": 10,
       "waktuTarhim": 6,
       "waktuAsmaul": 4,
-      "jamSlotDzikirSore": 0,
+      "jamSlotDzikirSore": "16:15",
       "paketMurottal": "juz30",
       "modeRamadhanPusat": {
         "aktif": false,
@@ -85,7 +85,58 @@
       "tanggalSelesai": "",
       "diperbaruiMs": 0
     },
-    "jadwalRutinan": [],
+    "jadwalRutinan": [
+      {
+        "id": "kalimat_1798008460453",
+        "nama": "Rangkaian subuh.",
+        "aktif": true,
+        "modeWaktu": "relatif",
+        "jam": "",
+        "jamSelesai": "",
+        "jangkarWaktu": "subuh",
+        "arah": "sebelum",
+        "offsetMenit": 25,
+        "volumePersen": 100,
+        "fadeOutDetik": 3,
+        "batasDurasiMenit": 25,
+        "hari": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "rantaiAudio": [
+          {
+            "tipe": "url",
+            "url": "https:\/\/www.hisnmuslim.com\/audio\/ar\/77.mp3",
+            "judul": "Ashbahna wa ashbahal mulku lillah \/ Amsaina (Dzikir Pagi & Petang)"
+          },
+          {
+            "tipe": "url",
+            "url": "https:\/\/www.hisnmuslim.com\/audio\/ar\/79.mp3",
+            "judul": "Sayyidul Istighfar (Allahumma anta rabbi...)"
+          },
+          {
+            "tipe": "everyayah",
+            "judul": "Ayat Kursi (QS. Al-Baqarah: 255) (Syekh Mishary Rashid Al-Afasy)",
+            "surah": 2,
+            "ayatMulai": 255,
+            "ayatSelesai": 255,
+            "qari": "Alafasy_128kbps"
+          },
+          {
+            "tipe": "asset",
+            "judul": "Tarhim Mahmud Al Hussary",
+            "path": "audio\/Tarhim Mahmud Al Hussary.ogg",
+            "aset": "audio\/Tarhim Mahmud Al Hussary.ogg"
+          }
+        ],
+        "sumberUrai": "offline"
+      }
+    ],
     "profilKhusus": {
       "MASRAGIL": {
         "nama": "masjid alfalah",
@@ -191,10 +242,9 @@
       }
     },
     "jamPerJam": {
-      "aktif": false,
+      "aktif": true,
       "mode": "pilihan",
       "pilihan": [
-        3,
         5
       ],
       "heningMulai": 22,
