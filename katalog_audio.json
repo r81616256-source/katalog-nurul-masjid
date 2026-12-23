@@ -29,14 +29,14 @@
   "ceramah_kajian": [],
   "_sinkronAdminV99": {
     "versi": 4,
-    "diperbaruiMs": 1797984168635,
+    "diperbaruiMs": 1798000890715,
     "jedaSemuaRutinanAdmin": false,
     "kontrolPusat": {
       "s_arham": "aktif",
       "s_murottal": "aktif",
       "s_asmaul": "aktif",
       "s_tarhim": "aktif",
-      "s_tarhim_subuh": "aktif",
+      "s_tarhim_subuh": "ikuti",
       "s_tarhim_dzuhur": "aktif",
       "s_tarhim_ashar": "aktif",
       "s_tarhim_maghrib": "aktif",
@@ -49,7 +49,7 @@
       "s_imsak": "aktif",
       "s_istiwa": "aktif",
       "s_bedug_kampung": "aktif",
-      "s_pujian_iqomah": "aktif",
+      "s_pujian_iqomah": "nonaktif",
       "jedaPusat": "nonaktif",
       "volumeAdaptifMalam": "aktif",
       "jamTenangAktif": "nonaktif",
@@ -58,7 +58,7 @@
       "waktuTarhim": 6,
       "waktuAsmaul": 4,
       "jamSlotDzikirSore": 0,
-      "paketMurottal": "muammar",
+      "paketMurottal": "juz30",
       "modeRamadhanPusat": {
         "aktif": false,
         "tanggalMulai": "",
@@ -112,7 +112,16 @@
               5,
               6
             ],
-            "rantaiAudio": []
+            "rantaiAudio": [
+              {
+                "tipe": "everyayah",
+                "judul": "QS. Al-Baqarah Ayat 1 sampai 20 (Syekh Mishary Rashid Al-Afasy)",
+                "surah": 2,
+                "ayatMulai": 1,
+                "ayatSelesai": 20,
+                "qari": "Alafasy_128kbps"
+              }
+            ]
           },
           {
             "id": "kalk2_1797955971942",
@@ -154,8 +163,8 @@
           "s_jam": "ikuti",
           "s_preterbit": "ikuti",
           "s_terbit": "ikuti",
-          "s_dhuha": "ikuti",
-          "s_dzikir_pagi": "ikuti",
+          "s_dhuha": "aktif",
+          "s_dzikir_pagi": "aktif",
           "s_dzikir_petang": "ikuti",
           "s_imsak": "ikuti",
           "s_istiwa": "ikuti",
@@ -180,6 +189,16 @@
           "jamSlotPagiDhuha": "06:15"
         }
       }
+    },
+    "jamPerJam": {
+      "aktif": false,
+      "mode": "pilihan",
+      "pilihan": [
+        3,
+        5
+      ],
+      "heningMulai": 22,
+      "heningSelesai": 4
     }
   }
 }
