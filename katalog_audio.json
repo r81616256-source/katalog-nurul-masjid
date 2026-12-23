@@ -10,6 +10,13 @@
       "judul": "26 doa sebelum tidur",
       "url": "https:\/\/archive.org\/download\/SaAdAlGhomidi26DoaSebelumTidur\/Sa_ad%20Al%20Ghomidi%20-%2026%20doa%20sebelum%20tidur.mp3",
       "wajibOffline": false
+    },
+    {
+      "id": "arc_1797957777110",
+      "nama": "Sa ad Al Ghomidi - 02 doa bangun tidur",
+      "judul": "Sa ad Al Ghomidi - 02 doa bangun tidur",
+      "url": "https:\/\/archive.org\/download\/DoaBangunTidur\/Sa_ad%20Al%20Ghomidi%20-%2002%20doa%20bangun%20tidur.ogg",
+      "wajibOffline": false
     }
   ],
   "pujian_vokal_murni": [],
@@ -22,7 +29,7 @@
   "ceramah_kajian": [],
   "_sinkronAdminV99": {
     "versi": 4,
-    "diperbaruiMs": 1797952479808,
+    "diperbaruiMs": 1797984168635,
     "jedaSemuaRutinanAdmin": false,
     "kontrolPusat": {
       "s_arham": "aktif",
@@ -36,7 +43,7 @@
       "s_tarhim_isya": "aktif",
       "s_adzan": "aktif",
       "s_doa_adzan": "aktif",
-      "s_jam": "aktif",
+      "s_jam": "nonaktif",
       "s_dzikir_pagi": "aktif",
       "s_dzikir_petang": "aktif",
       "s_imsak": "aktif",
@@ -82,13 +89,62 @@
     "profilKhusus": {
       "MASRAGIL": {
         "nama": "masjid alfalah",
-        "jadwalRutinan": [],
+        "jadwalRutinan": [
+          {
+            "id": "kalk1_1797955971940",
+            "nama": "Pra-Subuh (Murottal \/ Sholawat)",
+            "aktif": true,
+            "modeWaktu": "jam",
+            "jam": "03:22",
+            "jamSelesai": "03:49",
+            "jangkarWaktu": "subuh",
+            "arah": "sebelum",
+            "offsetMenit": 34,
+            "batasDurasiMenit": 27,
+            "volumePersen": 0,
+            "fadeOutDetik": 3,
+            "hari": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "rantaiAudio": []
+          },
+          {
+            "id": "kalk2_1797955971942",
+            "nama": "Pra-Subuh (Tarhim Penutup)",
+            "aktif": true,
+            "modeWaktu": "jam",
+            "jam": "03:49",
+            "jamSelesai": "03:55",
+            "jangkarWaktu": "subuh",
+            "arah": "sebelum",
+            "offsetMenit": 7,
+            "batasDurasiMenit": 6,
+            "volumePersen": 0,
+            "fadeOutDetik": 3,
+            "hari": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "rantaiAudio": []
+          }
+        ],
         "kontrolPusat": {
           "s_arham": "ikuti",
-          "s_murottal": "ikuti",
-          "s_asmaul": "ikuti",
+          "s_murottal": "nonaktif",
+          "s_asmaul": "nonaktif",
           "s_tarhim": "ikuti",
-          "s_tarhim_subuh": "ikuti",
+          "s_tarhim_subuh": "nonaktif",
           "s_tarhim_dzuhur": "ikuti",
           "s_tarhim_ashar": "ikuti",
           "s_tarhim_maghrib": "ikuti",
@@ -114,7 +170,7 @@
           "waktuArham": 0,
           "waktuTarhim": 0,
           "waktuAsmaul": 0,
-          "jamSlotDzikirSore": 0,
+          "jamSlotDzikirSore": 16,
           "paketMurottal": "",
           "modeRamadhanPusat": {
             "aktif": false,
