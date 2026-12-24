@@ -29,7 +29,7 @@
   "ceramah_kajian": [],
   "_sinkronAdminV99": {
     "versi": 4,
-    "diperbaruiMs": 1798113793116,
+    "diperbaruiMs": 1798114052960,
     "jedaSemuaRutinanAdmin": false,
     "kontrolPusat": {
       "s_arham": "aktif",
@@ -170,12 +170,7 @@
         "volumePersen": 0,
         "fadeOutDetik": 3,
         "hari": [
-          0,
-          1,
-          2,
-          3,
           4,
-          5,
           6
         ],
         "rantaiAudio": [
@@ -195,6 +190,38 @@
         "tipePengumumanTeks": false,
         "tanggalMulai": "",
         "tanggalSelesai": ""
+      },
+      {
+        "id": "bebas_1798113906472",
+        "nama": "doa tidurDoa Sebelum Tidur",
+        "judul": "doa tidurDoa Sebelum Tidur",
+        "aktif": true,
+        "simpanOffline": true,
+        "modeWaktu": "jam",
+        "jam": "21:00",
+        "jamSelesai": "",
+        "jangkarWaktu": "maghrib",
+        "arah": "sebelum",
+        "offsetMenit": 0,
+        "batasDurasiMenit": 0,
+        "volumePersen": 0,
+        "fadeOutDetik": 3,
+        "hari": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "rantaiAudio": [
+          {
+            "tipe": "url",
+            "url": "https:\/\/archive.org\/download\/SaAdAlGhomidi26DoaSebelumTidur\/Sa_ad%20Al%20Ghomidi%20-%2026%20doa%20sebelum%20tidur.mp3",
+            "judul": "26 doa sebelum tidur"
+          }
+        ]
       }
     ],
     "profilKhusus": {
