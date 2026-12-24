@@ -29,7 +29,7 @@
   "ceramah_kajian": [],
   "_sinkronAdminV99": {
     "versi": 4,
-    "diperbaruiMs": 1798079158629,
+    "diperbaruiMs": 1798079348399,
     "jedaSemuaRutinanAdmin": false,
     "kontrolPusat": {
       "s_arham": "nonaktif",
@@ -200,39 +200,6 @@
       "MASRAGIL": {
         "nama": "masjid alfalah",
         "jadwalRutinan": [
-          {
-            "id": "kalk1_1797955971940",
-            "nama": "Pra-Subuh (Murottal \/ Sholawat)",
-            "aktif": true,
-            "modeWaktu": "jam",
-            "jam": "03:22",
-            "jamSelesai": "03:49",
-            "jangkarWaktu": "subuh",
-            "arah": "sebelum",
-            "offsetMenit": 34,
-            "batasDurasiMenit": 27,
-            "volumePersen": 0,
-            "fadeOutDetik": 3,
-            "hari": [
-              0,
-              1,
-              2,
-              3,
-              4,
-              5,
-              6
-            ],
-            "rantaiAudio": [
-              {
-                "tipe": "everyayah",
-                "judul": "QS. Al-Baqarah Ayat 1 sampai 20 (Syekh Mishary Rashid Al-Afasy)",
-                "surah": 2,
-                "ayatMulai": 1,
-                "ayatSelesai": 20,
-                "qari": "Alafasy_128kbps"
-              }
-            ]
-          },
           {
             "id": "kalk2_1797955971942",
             "nama": "Pra-Subuh (Tarhim Penutup)",
