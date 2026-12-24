@@ -29,7 +29,7 @@
   "ceramah_kajian": [],
   "_sinkronAdminV99": {
     "versi": 4,
-    "diperbaruiMs": 1798112156665,
+    "diperbaruiMs": 1798113793116,
     "jedaSemuaRutinanAdmin": false,
     "kontrolPusat": {
       "s_arham": "aktif",
@@ -110,7 +110,7 @@
         "jamSelesai": "",
         "jangkarWaktu": "subuh",
         "arah": "sebelum",
-        "offsetMenit": 25,
+        "offsetMenit": 10,
         "volumePersen": 100,
         "fadeOutDetik": 3,
         "batasDurasiMenit": 25,
@@ -127,12 +127,14 @@
           {
             "tipe": "url",
             "url": "https:\/\/www.hisnmuslim.com\/audio\/ar\/77.mp3",
-            "judul": "Ashbahna wa ashbahal mulku lillah \/ Amsaina (Dzikir Pagi & Petang)"
+            "judul": "Ashbahna wa ashbahal mulku lillah \/ Amsaina (Dzikir Pagi & Petang)",
+            "durasiDetik": 54
           },
           {
             "tipe": "url",
             "url": "https:\/\/www.hisnmuslim.com\/audio\/ar\/79.mp3",
-            "judul": "Sayyidul Istighfar (Allahumma anta rabbi...)"
+            "judul": "Sayyidul Istighfar (Allahumma anta rabbi...)",
+            "durasiDetik": 27
           },
           {
             "tipe": "everyayah",
@@ -140,7 +142,8 @@
             "surah": 2,
             "ayatMulai": 255,
             "ayatSelesai": 255,
-            "qari": "Alafasy_128kbps"
+            "qari": "Alafasy_128kbps",
+            "durasiDetik": 6
           },
           {
             "tipe": "asset",
@@ -152,19 +155,20 @@
         "sumberUrai": "offline"
       },
       {
-        "id": "pola_sholat_subuh",
-        "nama": "Pola Subuh: Doa lalu Murottal lalu Tarhim",
-        "polaKode": "doa_murottal_tarhim",
+        "id": "bebas_1798112600663",
+        "nama": "doa malam",
+        "judul": "doa malamDoa Sebelum Tidur",
         "aktif": true,
-        "modeWaktu": "relatif",
-        "jangkarWaktu": "subuh",
+        "simpanOffline": true,
+        "modeWaktu": "jam",
+        "jam": "20:10",
+        "jamSelesai": "20:25",
+        "jangkarWaktu": "maghrib",
         "arah": "sebelum",
-        "offsetMenit": 21,
-        "jam": "",
-        "jamSelesai": "",
-        "volumePersen": 100,
+        "offsetMenit": 0,
+        "batasDurasiMenit": 15,
+        "volumePersen": 0,
         "fadeOutDetik": 3,
-        "batasDurasiMenit": 21,
         "hari": [
           0,
           1,
@@ -176,24 +180,21 @@
         ],
         "rantaiAudio": [
           {
-            "tipe": "aset",
-            "aset": "audio\/doa_adzan_tenang.mp3",
-            "judul": "Doa Pengantar Tenang (Offline)"
+            "tipe": "url",
+            "url": "https:\/\/archive.org\/download\/muammar_murottal_first\/MuammarZA_Murottal_036_Yasin.mp3",
+            "judul": "Surat 36. Yasin (KH. Muammar ZA (30 Juz, 114 Surat))"
           },
           {
             "tipe": "url",
-            "judul": "Surat 56. Al-Waqi'ah (KH. Muammar ZA (30 Juz, 114 Surat))",
-            "url": "https:\/\/archive.org\/download\/muammar_murottal_first\/MuammarZA_Murottal_056_Al_Waqiah.mp3",
-            "surah": 56,
-            "qari": "muammar_za_30juz"
-          },
-          {
-            "tipe": "asset",
-            "judul": "Tarhim Masjid Klasik",
-            "path": "audio\/tarhim.ogg",
-            "aset": "audio\/tarhim.ogg"
+            "url": "https:\/\/archive.org\/download\/koleksiSholawatMuammar\/muammar-ya_sayyidi%20%20%28fathulwahhab.blogspot.com%29.ogg",
+            "judul": "muammar-ya sayyidi  (fathulwahhab.blogspot.com)",
+            "durasiDetik": 1093
           }
-        ]
+        ],
+        "teksPengantar": "",
+        "tipePengumumanTeks": false,
+        "tanggalMulai": "",
+        "tanggalSelesai": ""
       }
     ],
     "profilKhusus": {
