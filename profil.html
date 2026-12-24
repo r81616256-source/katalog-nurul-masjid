@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aktifkan Profil - Nurul Masjid Pro</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; background: #0b2419; color: #f4f7f5; margin: 0; padding: 24px 18px; line-height: 1.55; }
+  .kartu { max-width: 480px; margin: 0 auto; background: #123626; border: 1px solid #2a6347; border-radius: 16px; padding: 22px; }
+  h1 { margin: 0 0 8px 0; font-size: 22px; color: #f6e3a1; }
+  .kode-box { background: #0a1f15; border: 1px dashed #6ad19b; border-radius: 12px; padding: 14px; text-align: center; font-size: 24px; font-weight: 700; letter-spacing: 1px; color: #9cf2c2; margin: 14px 0; }
+  .tombol { display: block; width: 100%; box-sizing: border-box; text-align: center; text-decoration: none; padding: 15px 16px; border-radius: 12px; font-size: 17px; font-weight: 700; margin: 10px 0; border: 0; cursor: pointer; }
+  .utama { background: #1e9e5c; color: #ffffff; }
+  .cadangan { background: #1c4d36; color: #e8f5ee; border: 1px solid #4aa374; }
+  .salin { background: #2c4a3c; color: #f6e3a1; border: 1px solid #b59e58; }
+  .catatan { font-size: 14px; color: #cfe3d8; margin-top: 14px; }
+  .status { font-size: 14px; color: #f6e3a1; margin-top: 8px; min-height: 20px; }
+  .footer { margin-top: 18px; font-size: 13px; color: #9ec2ae; text-align: center; }
+</style>
+</head>
+<body>
+<main class="kartu">
+  <h1>Nurul Masjid Pro</h1>
+  <p id="ket">Menyiapkan aktivasi profil khusus masjid di aplikasi Nurul Masjid Pro.</p>
+  <div id="kodeBox" class="kode-box" aria-live="polite">MEMUAT...</div>
+  <a id="btnIntent" class="tombol utama" href="#">Buka di Nurul Masjid Pro</a>
+  <a id="btnSkema" class="tombol cadangan" href="#">Buka Langsung (Jalur Alternatif)</a>
+  <button id="btnSalin" type="button" class="tombol salin">Salin Kode Profil</button>
+  <div id="status" class="status" role="status" aria-live="polite"></div>
+  <p class="catatan">Jika aplikasi tidak terbuka otomatis, ketuk tombol Buka di Nurul Masjid Pro di atas. Jika belum memasang aplikasi, pasang dulu Nurul Masjid Pro lalu ketuk lagi tautan ini atau masukkan kode profil secara manual di menu Profil.</p>
+  <div class="footer">Star Amanah Technologies<br>Bagian dari Star Digital Persada</div>
+</main>
+<script>
+(function() {
+  var params = new URLSearchParams(window.location.search);
+  var raw = (params.get("kode") || "").trim().toUpperCase().replace(/[^A-Z0-9_-]/g, "").slice(0, 32);
+  var kodeBox = document.getElementById("kodeBox");
+  var btnIntent = document.getElementById("btnIntent");
+  var btnSkema = document.getElementById("btnSkema");
+  var btnSalin = document.getElementById("btnSalin");
+  var statusEl = document.getElementById("status");
+  if (!raw) {
+    kodeBox.textContent = "KODE TIDAK DITEMUKAN";
+    document.getElementById("ket").textContent = "Tautan ini belum memuat kode profil. Minta tautan resmi dari pengurus masjid Anda.";
+    btnIntent.style.display = "none";
+    btnSkema.style.display = "none";
+    btnSalin.style.display = "none";
+    return;
+  }
+  var enc = encodeURIComponent(raw);
+  var urlIntent = "intent://profil?kode=" + enc + "#Intent;scheme=nurulmasjid;package=id.nidaulmasjid.pro;end";
+  var urlSkema = "nurulmasjid://profil?kode=" + enc;
+  kodeBox.textContent = raw;
+  btnIntent.href = urlIntent;
+  btnIntent.textContent = "Buka di Nurul Masjid Pro (Profil " + raw + ")";
+  btnSkema.href = urlSkema;
+  btnSalin.textContent = "Salin Kode Profil (" + raw + ")";
+  btnSalin.addEventListener("click", function() {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(raw).then(function() {
+        statusEl.textContent = "Kode profil " + raw + " berhasil disalin.";
+      }, function() {
+        statusEl.textContent = "Silakan salin manual kode: " + raw;
+      });
+    } else {
+      statusEl.textContent = "Kode profil Anda: " + raw;
+    }
+  });
+  statusEl.textContent = "Membuka Nurul Masjid Pro secara otomatis...";
+  setTimeout(function() {
+    window.location.href = urlIntent;
+  }, 350);
+})();
+</script>
+</body>
+</html>
