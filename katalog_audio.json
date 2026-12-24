@@ -29,14 +29,14 @@
   "ceramah_kajian": [],
   "_sinkronAdminV99": {
     "versi": 4,
-    "diperbaruiMs": 1798114052960,
+    "diperbaruiMs": 1798146996050,
     "jedaSemuaRutinanAdmin": false,
     "kontrolPusat": {
       "s_arham": "aktif",
       "s_murottal": "aktif",
       "s_asmaul": "aktif",
       "s_tarhim": "aktif",
-      "s_tarhim_subuh": "aktif",
+      "s_tarhim_subuh": "ikuti",
       "s_tarhim_dzuhur": "aktif",
       "s_tarhim_ashar": "aktif",
       "s_tarhim_maghrib": "aktif",
