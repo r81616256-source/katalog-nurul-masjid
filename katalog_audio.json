@@ -29,7 +29,7 @@
   "ceramah_kajian": [],
   "_sinkronAdminV99": {
     "versi": 4,
-    "diperbaruiMs": 1798079348399,
+    "diperbaruiMs": 1798080096485,
     "jedaSemuaRutinanAdmin": false,
     "kontrolPusat": {
       "s_arham": "nonaktif",
@@ -201,30 +201,6 @@
         "nama": "masjid alfalah",
         "jadwalRutinan": [
           {
-            "id": "kalk2_1797955971942",
-            "nama": "Pra-Subuh (Tarhim Penutup)",
-            "aktif": true,
-            "modeWaktu": "jam",
-            "jam": "03:49",
-            "jamSelesai": "03:55",
-            "jangkarWaktu": "subuh",
-            "arah": "sebelum",
-            "offsetMenit": 7,
-            "batasDurasiMenit": 6,
-            "volumePersen": 0,
-            "fadeOutDetik": 3,
-            "hari": [
-              0,
-              1,
-              2,
-              3,
-              4,
-              5,
-              6
-            ],
-            "rantaiAudio": []
-          },
-          {
             "id": "pola_sholat_subuh",
             "nama": "Pola Subuh: Doa lalu Murottal lalu Tarhim",
             "polaKode": "doa_murottal_tarhim",
@@ -390,12 +366,6 @@
                 "durasiDetik": 32
               },
               {
-                "tipe": "asset",
-                "judul": "Tarhim Masjid Klasik",
-                "path": "audio\/tarhim.ogg",
-                "aset": "audio\/tarhim.ogg"
-              },
-              {
                 "tipe": "url",
                 "url": "https:\/\/download.quranicaudio.com\/quran\/sa3d_al-ghaamidi\/complete\/106.mp3",
                 "judul": "Surat 106. Quraisy (Syekh Saad Al-Ghamdi)",
@@ -466,8 +436,40 @@
                 "surah": 114,
                 "qari": "sa3d_al-ghaamidi\/complete",
                 "durasiDetik": 35
+              },
+              {
+                "tipe": "asset",
+                "judul": "Tarhim Mahmud Al Hussary",
+                "path": "audio\/Tarhim Mahmud Al Hussary.ogg",
+                "aset": "audio\/Tarhim Mahmud Al Hussary.ogg"
               }
             ]
+          },
+          {
+            "id": "bebas_1798079435344",
+            "nama": "Doa Sebelum Tidur",
+            "judul": "Doa Sebelum Tidur",
+            "aktif": true,
+            "simpanOffline": true,
+            "modeWaktu": "jam",
+            "jam": "21:30",
+            "jamSelesai": "",
+            "jangkarWaktu": "maghrib",
+            "arah": "sebelum",
+            "offsetMenit": 0,
+            "batasDurasiMenit": 0,
+            "volumePersen": 0,
+            "fadeOutDetik": 3,
+            "hari": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "rantaiAudio": []
           }
         ],
         "kontrolPusat": {
