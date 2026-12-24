@@ -29,7 +29,7 @@
   "ceramah_kajian": [],
   "_sinkronAdminV99": {
     "versi": 4,
-    "diperbaruiMs": 1798053596391,
+    "diperbaruiMs": 1798076486294,
     "jedaSemuaRutinanAdmin": false,
     "kontrolPusat": {
       "s_arham": "nonaktif",
@@ -71,7 +71,20 @@
       "s_tahajud": "aktif",
       "jamSlotPagiDhuha": "06:00",
       "s_luruskan_shaf": "ikuti",
-      "s_countdown_iqomah": "ikuti"
+      "s_countdown_iqomah": "ikuti",
+      "s_bel": "ikuti",
+      "s_vo_manusia": "ikuti",
+      "s_vo_masuk_waktu": "ikuti",
+      "s_rawatib": "ikuti",
+      "s_musafir": "ikuti",
+      "s_matikan_adzan_jumat": "ikuti",
+      "s_lewati_iqomah_jumat": "ikuti",
+      "s_tarhim_jumat": "ikuti",
+      "s_yasin_malam_jumat": "ikuti",
+      "s_buka_puasa": "ikuti",
+      "s_marbot": "ikuti",
+      "s_kehatihatian": "ikuti",
+      "s_laporan3waktu": "ikuti"
     },
     "infoPembaruan": {
       "aktif": false,
@@ -146,12 +159,12 @@
         "modeWaktu": "relatif",
         "jangkarWaktu": "subuh",
         "arah": "sebelum",
-        "offsetMenit": 78,
+        "offsetMenit": 21,
         "jam": "",
         "jamSelesai": "",
         "volumePersen": 100,
         "fadeOutDetik": 3,
-        "batasDurasiMenit": 23,
+        "batasDurasiMenit": 21,
         "hari": [
           0,
           1,
@@ -179,153 +192,6 @@
             "judul": "Tarhim Masjid Klasik",
             "path": "audio\/tarhim.ogg",
             "aset": "audio\/tarhim.ogg"
-          },
-          {
-            "tipe": "url",
-            "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/094.mp3",
-            "judul": "Surat 94. Asy-Syarh (Syekh Mishary Rashid Al-Afasy)",
-            "surah": 94,
-            "qari": "mishaari_raashid_al_3afaasee"
-          },
-          {
-            "tipe": "url",
-            "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/095.mp3",
-            "judul": "Surat 95. At-Tin (Syekh Mishary Rashid Al-Afasy)",
-            "surah": 95,
-            "qari": "mishaari_raashid_al_3afaasee"
-          },
-          {
-            "tipe": "url",
-            "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/096.mp3",
-            "judul": "Surat 96. Al-'Alaq (Syekh Mishary Rashid Al-Afasy)",
-            "surah": 96,
-            "qari": "mishaari_raashid_al_3afaasee"
-          },
-          {
-            "tipe": "url",
-            "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/097.mp3",
-            "judul": "Surat 97. Al-Qadr (Syekh Mishary Rashid Al-Afasy)",
-            "surah": 97,
-            "qari": "mishaari_raashid_al_3afaasee"
-          },
-          {
-            "tipe": "url",
-            "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/098.mp3",
-            "judul": "Surat 98. Al-Bayyinah (Syekh Mishary Rashid Al-Afasy)",
-            "surah": 98,
-            "qari": "mishaari_raashid_al_3afaasee"
-          },
-          {
-            "tipe": "url",
-            "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/099.mp3",
-            "judul": "Surat 99. Az-Zalzalah (Syekh Mishary Rashid Al-Afasy)",
-            "surah": 99,
-            "qari": "mishaari_raashid_al_3afaasee"
-          },
-          {
-            "tipe": "url",
-            "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/100.mp3",
-            "judul": "Surat 100. Al-'Adiyat (Syekh Mishary Rashid Al-Afasy)",
-            "surah": 100,
-            "qari": "mishaari_raashid_al_3afaasee"
-          },
-          {
-            "tipe": "url",
-            "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/101.mp3",
-            "judul": "Surat 101. Al-Qari'ah (Syekh Mishary Rashid Al-Afasy)",
-            "surah": 101,
-            "qari": "mishaari_raashid_al_3afaasee"
-          },
-          {
-            "tipe": "url",
-            "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/102.mp3",
-            "judul": "Surat 102. At-Takasur (Syekh Mishary Rashid Al-Afasy)",
-            "surah": 102,
-            "qari": "mishaari_raashid_al_3afaasee"
-          },
-          {
-            "tipe": "url",
-            "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/103.mp3",
-            "judul": "Surat 103. Al-'Asr (Syekh Mishary Rashid Al-Afasy)",
-            "surah": 103,
-            "qari": "mishaari_raashid_al_3afaasee"
-          },
-          {
-            "tipe": "url",
-            "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/104.mp3",
-            "judul": "Surat 104. Al-Humazah (Syekh Mishary Rashid Al-Afasy)",
-            "surah": 104,
-            "qari": "mishaari_raashid_al_3afaasee"
-          },
-          {
-            "tipe": "url",
-            "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/105.mp3",
-            "judul": "Surat 105. Al-Fil (Syekh Mishary Rashid Al-Afasy)",
-            "surah": 105,
-            "qari": "mishaari_raashid_al_3afaasee"
-          },
-          {
-            "tipe": "url",
-            "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/106.mp3",
-            "judul": "Surat 106. Quraisy (Syekh Mishary Rashid Al-Afasy)",
-            "surah": 106,
-            "qari": "mishaari_raashid_al_3afaasee"
-          },
-          {
-            "tipe": "url",
-            "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/107.mp3",
-            "judul": "Surat 107. Al-Ma'un (Syekh Mishary Rashid Al-Afasy)",
-            "surah": 107,
-            "qari": "mishaari_raashid_al_3afaasee"
-          },
-          {
-            "tipe": "url",
-            "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/108.mp3",
-            "judul": "Surat 108. Al-Kausar (Syekh Mishary Rashid Al-Afasy)",
-            "surah": 108,
-            "qari": "mishaari_raashid_al_3afaasee"
-          },
-          {
-            "tipe": "url",
-            "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/109.mp3",
-            "judul": "Surat 109. Al-Kafirun (Syekh Mishary Rashid Al-Afasy)",
-            "surah": 109,
-            "qari": "mishaari_raashid_al_3afaasee"
-          },
-          {
-            "tipe": "url",
-            "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/110.mp3",
-            "judul": "Surat 110. An-Nasr (Syekh Mishary Rashid Al-Afasy)",
-            "surah": 110,
-            "qari": "mishaari_raashid_al_3afaasee"
-          },
-          {
-            "tipe": "url",
-            "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/111.mp3",
-            "judul": "Surat 111. Al-Lahab (Syekh Mishary Rashid Al-Afasy)",
-            "surah": 111,
-            "qari": "mishaari_raashid_al_3afaasee"
-          },
-          {
-            "tipe": "url",
-            "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/112.mp3",
-            "judul": "Surat 112. Al-Ikhlas (Syekh Mishary Rashid Al-Afasy)",
-            "surah": 112,
-            "qari": "mishaari_raashid_al_3afaasee"
-          },
-          {
-            "tipe": "url",
-            "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/113.mp3",
-            "judul": "Surat 113. Al-Falaq (Syekh Mishary Rashid Al-Afasy)",
-            "surah": 113,
-            "qari": "mishaari_raashid_al_3afaasee"
-          },
-          {
-            "tipe": "url",
-            "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/114.mp3",
-            "judul": "Surat 114. An-Nas (Syekh Mishary Rashid Al-Afasy)",
-            "surah": 114,
-            "qari": "mishaari_raashid_al_3afaasee"
           }
         ]
       }
@@ -390,6 +256,139 @@
               6
             ],
             "rantaiAudio": []
+          },
+          {
+            "id": "pola_sholat_subuh",
+            "nama": "Pola Subuh: Doa lalu Murottal lalu Tarhim",
+            "polaKode": "doa_murottal_tarhim",
+            "aktif": true,
+            "modeWaktu": "relatif",
+            "jangkarWaktu": "subuh",
+            "arah": "sebelum",
+            "offsetMenit": 17,
+            "jam": "",
+            "jamSelesai": "",
+            "volumePersen": 100,
+            "fadeOutDetik": 3,
+            "batasDurasiMenit": 25,
+            "hari": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "rantaiAudio": [
+              {
+                "tipe": "url",
+                "url": "https:\/\/www.hisnmuslim.com\/audio\/ar\/77.mp3",
+                "judul": "Ashbahna wa ashbahal mulku lillah \/ Amsaina (Dzikir Pagi & Petang)",
+                "durasiDetik": 54
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/www.hisnmuslim.com\/audio\/ar\/79.mp3",
+                "judul": "Sayyidul Istighfar (Allahumma anta rabbi...)",
+                "durasiDetik": 27
+              },
+              {
+                "tipe": "everyayah",
+                "judul": "Ayat Kursi (QS. Al-Baqarah: 255) (Syekh Mishary Rashid Al-Afasy)",
+                "surah": 2,
+                "ayatMulai": 255,
+                "ayatSelesai": 255,
+                "qari": "Alafasy_128kbps",
+                "durasiDetik": 6
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/105.mp3",
+                "judul": "Surat 105. Al-Fil (Syekh Mishary Rashid Al-Afasy)",
+                "surah": 105,
+                "qari": "mishaari_raashid_al_3afaasee",
+                "durasiDetik": 49
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/106.mp3",
+                "judul": "Surat 106. Quraisy (Syekh Mishary Rashid Al-Afasy)",
+                "surah": 106,
+                "qari": "mishaari_raashid_al_3afaasee",
+                "durasiDetik": 43
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/107.mp3",
+                "judul": "Surat 107. Al-Ma'un (Syekh Mishary Rashid Al-Afasy)",
+                "surah": 107,
+                "qari": "mishaari_raashid_al_3afaasee",
+                "durasiDetik": 58
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/108.mp3",
+                "judul": "Surat 108. Al-Kausar (Syekh Mishary Rashid Al-Afasy)",
+                "surah": 108,
+                "qari": "mishaari_raashid_al_3afaasee",
+                "durasiDetik": 25
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/109.mp3",
+                "judul": "Surat 109. Al-Kafirun (Syekh Mishary Rashid Al-Afasy)",
+                "surah": 109,
+                "qari": "mishaari_raashid_al_3afaasee",
+                "durasiDetik": 54
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/110.mp3",
+                "judul": "Surat 110. An-Nasr (Syekh Mishary Rashid Al-Afasy)",
+                "surah": 110,
+                "qari": "mishaari_raashid_al_3afaasee",
+                "durasiDetik": 35
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/111.mp3",
+                "judul": "Surat 111. Al-Lahab (Syekh Mishary Rashid Al-Afasy)",
+                "surah": 111,
+                "qari": "mishaari_raashid_al_3afaasee",
+                "durasiDetik": 42
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/112.mp3",
+                "judul": "Surat 112. Al-Ikhlas (Syekh Mishary Rashid Al-Afasy)",
+                "surah": 112,
+                "qari": "mishaari_raashid_al_3afaasee",
+                "durasiDetik": 22
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/113.mp3",
+                "judul": "Surat 113. Al-Falaq (Syekh Mishary Rashid Al-Afasy)",
+                "surah": 113,
+                "qari": "mishaari_raashid_al_3afaasee",
+                "durasiDetik": 33
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/114.mp3",
+                "judul": "Surat 114. An-Nas (Syekh Mishary Rashid Al-Afasy)",
+                "surah": 114,
+                "qari": "mishaari_raashid_al_3afaasee",
+                "durasiDetik": 50
+              },
+              {
+                "tipe": "asset",
+                "judul": "Tarhim Mahmud Al Hussary",
+                "path": "audio\/Tarhim Mahmud Al Hussary.ogg",
+                "aset": "audio\/Tarhim Mahmud Al Hussary.ogg"
+              }
+            ]
           }
         ],
         "kontrolPusat": {
@@ -435,16 +434,187 @@
       },
       "MASJID01": {
         "nama": "almansyur",
-        "jadwalRutinan": [],
+        "jadwalRutinan": [
+          {
+            "id": "kalk1_1798054618599",
+            "nama": "Pra-Subuh (Murottal \/ Sholawat)",
+            "aktif": true,
+            "modeWaktu": "jam",
+            "jam": "03:29",
+            "jamSelesai": "03:49",
+            "jangkarWaktu": "subuh",
+            "arah": "sebelum",
+            "offsetMenit": 27,
+            "batasDurasiMenit": 20,
+            "volumePersen": 0,
+            "fadeOutDetik": 3,
+            "hari": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "rantaiAudio": [
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/105.mp3",
+                "judul": "Surat 105. Al-Fil (Syekh Mishary Rashid Al-Afasy)",
+                "surah": 105,
+                "qari": "mishaari_raashid_al_3afaasee"
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/106.mp3",
+                "judul": "Surat 106. Quraisy (Syekh Mishary Rashid Al-Afasy)",
+                "surah": 106,
+                "qari": "mishaari_raashid_al_3afaasee"
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/107.mp3",
+                "judul": "Surat 107. Al-Ma'un (Syekh Mishary Rashid Al-Afasy)",
+                "surah": 107,
+                "qari": "mishaari_raashid_al_3afaasee"
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/108.mp3",
+                "judul": "Surat 108. Al-Kausar (Syekh Mishary Rashid Al-Afasy)",
+                "surah": 108,
+                "qari": "mishaari_raashid_al_3afaasee"
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/109.mp3",
+                "judul": "Surat 109. Al-Kafirun (Syekh Mishary Rashid Al-Afasy)",
+                "surah": 109,
+                "qari": "mishaari_raashid_al_3afaasee"
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/110.mp3",
+                "judul": "Surat 110. An-Nasr (Syekh Mishary Rashid Al-Afasy)",
+                "surah": 110,
+                "qari": "mishaari_raashid_al_3afaasee"
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/111.mp3",
+                "judul": "Surat 111. Al-Lahab (Syekh Mishary Rashid Al-Afasy)",
+                "surah": 111,
+                "qari": "mishaari_raashid_al_3afaasee"
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/112.mp3",
+                "judul": "Surat 112. Al-Ikhlas (Syekh Mishary Rashid Al-Afasy)",
+                "surah": 112,
+                "qari": "mishaari_raashid_al_3afaasee"
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/113.mp3",
+                "judul": "Surat 113. Al-Falaq (Syekh Mishary Rashid Al-Afasy)",
+                "surah": 113,
+                "qari": "mishaari_raashid_al_3afaasee"
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/mishaari_raashid_al_3afaasee\/114.mp3",
+                "judul": "Surat 114. An-Nas (Syekh Mishary Rashid Al-Afasy)",
+                "surah": 114,
+                "qari": "mishaari_raashid_al_3afaasee"
+              }
+            ]
+          },
+          {
+            "id": "kalk2_1798054618602",
+            "nama": "Pra-Subuh (Tarhim Penutup)",
+            "aktif": true,
+            "modeWaktu": "jam",
+            "jam": "03:49",
+            "jamSelesai": "03:55",
+            "jangkarWaktu": "subuh",
+            "arah": "sebelum",
+            "offsetMenit": 7,
+            "batasDurasiMenit": 6,
+            "volumePersen": 0,
+            "fadeOutDetik": 3,
+            "hari": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "rantaiAudio": [
+              {
+                "tipe": "asset",
+                "judul": "Tarhim Mahmud Al Hussary",
+                "path": "audio\/Tarhim Mahmud Al Hussary.ogg",
+                "aset": "audio\/Tarhim Mahmud Al Hussary.ogg"
+              }
+            ]
+          },
+          {
+            "id": "pola_sholat_subuh",
+            "nama": "Pola Subuh: Doa lalu Murottal lalu Tarhim",
+            "polaKode": "doa_murottal_tarhim",
+            "aktif": true,
+            "modeWaktu": "relatif",
+            "jangkarWaktu": "subuh",
+            "arah": "sebelum",
+            "offsetMenit": 23,
+            "jam": "",
+            "jamSelesai": "",
+            "volumePersen": 100,
+            "fadeOutDetik": 3,
+            "batasDurasiMenit": 23,
+            "hari": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "rantaiAudio": [
+              {
+                "tipe": "aset",
+                "aset": "audio\/doa_adzan_tenang.mp3",
+                "judul": "Doa Pengantar Tenang (Offline)"
+              },
+              {
+                "tipe": "url",
+                "judul": "Surat 56. Al-Waqi'ah (KH. Muammar ZA (30 Juz, 114 Surat))",
+                "url": "https:\/\/archive.org\/download\/muammar_murottal_first\/MuammarZA_Murottal_056_Al_Waqiah.mp3",
+                "surah": 56,
+                "qari": "muammar_za_30juz"
+              },
+              {
+                "tipe": "asset",
+                "judul": "Tarhim Masjid Klasik",
+                "path": "audio\/tarhim.ogg",
+                "aset": "audio\/tarhim.ogg"
+              }
+            ]
+          }
+        ],
         "kontrolPusat": {
           "s_arham": "ikuti",
           "s_murottal": "ikuti",
-          "s_asmaul": "ikuti",
+          "s_asmaul": "nonaktif",
           "s_tarhim": "ikuti",
-          "s_tarhim_subuh": "ikuti",
+          "s_tarhim_subuh": "nonaktif",
           "s_tarhim_dzuhur": "ikuti",
           "s_tarhim_ashar": "ikuti",
-          "s_tarhim_maghrib": "ikuti",
+          "s_tarhim_maghrib": "nonaktif",
           "s_tarhim_isya": "ikuti",
           "s_adzan": "ikuti",
           "s_doa_adzan": "ikuti",
