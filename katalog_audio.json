@@ -29,7 +29,7 @@
   "ceramah_kajian": [],
   "_sinkronAdminV99": {
     "versi": 4,
-    "diperbaruiMs": 1798076486294,
+    "diperbaruiMs": 1798079103846,
     "jedaSemuaRutinanAdmin": false,
     "kontrolPusat": {
       "s_arham": "nonaktif",
@@ -389,6 +389,118 @@
                 "aset": "audio\/Tarhim Mahmud Al Hussary.ogg"
               }
             ]
+          },
+          {
+            "id": "pola_sholat_dzuhur",
+            "nama": "Pola Dzuhur: Murottal lalu Tarhim",
+            "polaKode": "murottal_tarhim",
+            "aktif": true,
+            "modeWaktu": "relatif",
+            "jangkarWaktu": "dzuhur",
+            "arah": "sebelum",
+            "offsetMenit": 13,
+            "jam": "",
+            "jamSelesai": "",
+            "volumePersen": 100,
+            "fadeOutDetik": 3,
+            "batasDurasiMenit": 16,
+            "hari": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "rantaiAudio": [
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/sa3d_al-ghaamidi\/complete\/105.mp3",
+                "judul": "Surat 105. Al-Fil (Syekh Saad Al-Ghamdi)",
+                "surah": 105,
+                "qari": "sa3d_al-ghaamidi\/complete",
+                "durasiDetik": 32
+              },
+              {
+                "tipe": "asset",
+                "judul": "Tarhim Masjid Klasik",
+                "path": "audio\/tarhim.ogg",
+                "aset": "audio\/tarhim.ogg"
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/sa3d_al-ghaamidi\/complete\/106.mp3",
+                "judul": "Surat 106. Quraisy (Syekh Saad Al-Ghamdi)",
+                "surah": 106,
+                "qari": "sa3d_al-ghaamidi\/complete",
+                "durasiDetik": 30
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/sa3d_al-ghaamidi\/complete\/107.mp3",
+                "judul": "Surat 107. Al-Ma'un (Syekh Saad Al-Ghamdi)",
+                "surah": 107,
+                "qari": "sa3d_al-ghaamidi\/complete",
+                "durasiDetik": 39
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/sa3d_al-ghaamidi\/complete\/108.mp3",
+                "judul": "Surat 108. Al-Kausar (Syekh Saad Al-Ghamdi)",
+                "surah": 108,
+                "qari": "sa3d_al-ghaamidi\/complete",
+                "durasiDetik": 17
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/sa3d_al-ghaamidi\/complete\/109.mp3",
+                "judul": "Surat 109. Al-Kafirun (Syekh Saad Al-Ghamdi)",
+                "surah": 109,
+                "qari": "sa3d_al-ghaamidi\/complete",
+                "durasiDetik": 39
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/sa3d_al-ghaamidi\/complete\/110.mp3",
+                "judul": "Surat 110. An-Nasr (Syekh Saad Al-Ghamdi)",
+                "surah": 110,
+                "qari": "sa3d_al-ghaamidi\/complete",
+                "durasiDetik": 27
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/sa3d_al-ghaamidi\/complete\/111.mp3",
+                "judul": "Surat 111. Al-Lahab (Syekh Saad Al-Ghamdi)",
+                "surah": 111,
+                "qari": "sa3d_al-ghaamidi\/complete",
+                "durasiDetik": 31
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/sa3d_al-ghaamidi\/complete\/112.mp3",
+                "judul": "Surat 112. Al-Ikhlas (Syekh Saad Al-Ghamdi)",
+                "surah": 112,
+                "qari": "sa3d_al-ghaamidi\/complete",
+                "durasiDetik": 16
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/sa3d_al-ghaamidi\/complete\/113.mp3",
+                "judul": "Surat 113. Al-Falaq (Syekh Saad Al-Ghamdi)",
+                "surah": 113,
+                "qari": "sa3d_al-ghaamidi\/complete",
+                "durasiDetik": 27
+              },
+              {
+                "tipe": "url",
+                "url": "https:\/\/download.quranicaudio.com\/quran\/sa3d_al-ghaamidi\/complete\/114.mp3",
+                "judul": "Surat 114. An-Nas (Syekh Saad Al-Ghamdi)",
+                "surah": 114,
+                "qari": "sa3d_al-ghaamidi\/complete",
+                "durasiDetik": 35
+              }
+            ]
           }
         ],
         "kontrolPusat": {
@@ -397,7 +509,7 @@
           "s_asmaul": "nonaktif",
           "s_tarhim": "ikuti",
           "s_tarhim_subuh": "nonaktif",
-          "s_tarhim_dzuhur": "ikuti",
+          "s_tarhim_dzuhur": "nonaktif",
           "s_tarhim_ashar": "ikuti",
           "s_tarhim_maghrib": "ikuti",
           "s_tarhim_isya": "ikuti",
@@ -417,13 +529,13 @@
           "s_pujian_iqomah": "ikuti",
           "jedaPusat": "ikuti",
           "volumeAdaptifMalam": "ikuti",
-          "jamTenangAktif": "ikuti",
+          "jamTenangAktif": "nonaktif",
           "waktuMurottal": 0,
           "waktuArham": 0,
           "waktuTarhim": 0,
           "waktuAsmaul": 0,
           "jamSlotDzikirSore": 16,
-          "paketMurottal": "",
+          "paketMurottal": "mishary",
           "modeRamadhanPusat": {
             "aktif": false,
             "tanggalMulai": "",
