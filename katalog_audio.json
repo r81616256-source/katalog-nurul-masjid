@@ -29,7 +29,7 @@
   "ceramah_kajian": [],
   "_sinkronAdminV99": {
     "versi": 4,
-    "diperbaruiMs": 1798080096485,
+    "diperbaruiMs": 1798080449507,
     "jedaSemuaRutinanAdmin": false,
     "kontrolPusat": {
       "s_arham": "nonaktif",
@@ -469,7 +469,13 @@
               5,
               6
             ],
-            "rantaiAudio": []
+            "rantaiAudio": [
+              {
+                "tipe": "url",
+                "url": "https:\/\/archive.org\/download\/SaAdAlGhomidi26DoaSebelumTidur\/Sa_ad%20Al%20Ghomidi%20-%2026%20doa%20sebelum%20tidur.mp3",
+                "judul": "26 doa sebelum tidur"
+              }
+            ]
           }
         ],
         "kontrolPusat": {
@@ -503,7 +509,7 @@
           "waktuArham": 0,
           "waktuTarhim": 0,
           "waktuAsmaul": 0,
-          "jamSlotDzikirSore": 16,
+          "jamSlotDzikirSore": "16:15",
           "paketMurottal": "mishary",
           "modeRamadhanPusat": {
             "aktif": false,
