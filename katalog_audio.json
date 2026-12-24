@@ -29,7 +29,7 @@
   "ceramah_kajian": [],
   "_sinkronAdminV99": {
     "versi": 4,
-    "diperbaruiMs": 1798112025610,
+    "diperbaruiMs": 1798112156665,
     "jedaSemuaRutinanAdmin": false,
     "kontrolPusat": {
       "s_arham": "aktif",
@@ -57,7 +57,7 @@
       "waktuArham": 10,
       "waktuTarhim": 6,
       "waktuAsmaul": 4,
-      "jamSlotDzikirSore": 0,
+      "jamSlotDzikirSore": "19:20",
       "paketMurottal": "muammar",
       "modeRamadhanPusat": {
         "aktif": false,
