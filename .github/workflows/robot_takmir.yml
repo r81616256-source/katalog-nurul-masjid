@@ -1,0 +1,35 @@
+name: Robot Takmir Digital 24 Jam
+
+on:
+  schedule:
+    # Pukul 02.00 WIB, 05.30 WIB, dan 17.00 WIB setiap hari
+    - cron: '0 19 * * *'
+    - cron: '30 22 * * *'
+    - cron: '0 10 * * *'
+  push:
+    paths:
+      - 'katalog_audio.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  patroli_takmir:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ambil Repositori
+        uses: actions/checkout@v4
+
+      - name: Jalankan Robot Takmir Digital
+        run: python3 scripts/robot_takmir.py
+
+      - name: Simpan Laporan dan Perbaikan Otomatis
+        run: |
+          git config user.name 'Robot Takmir Nurul Masjid'
+          git config user.email 'robot@nurulmasjid.local'
+          git add laporan_robot.json katalog_audio.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Patroli otomatis Robot Takmir Digital 24 Jam'
+            git push
+          fi
