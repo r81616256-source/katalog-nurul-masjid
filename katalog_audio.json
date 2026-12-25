@@ -29,7 +29,7 @@
   "ceramah_kajian": [],
   "_sinkronAdminV99": {
     "versi": 4,
-    "diperbaruiMs": 1798146996050,
+    "diperbaruiMs": 1798160884446,
     "jedaSemuaRutinanAdmin": false,
     "kontrolPusat": {
       "s_arham": "aktif",
@@ -79,8 +79,8 @@
       "s_musafir": "aktif",
       "s_matikan_adzan_jumat": "aktif",
       "s_lewati_iqomah_jumat": "aktif",
-      "s_tarhim_jumat": "aktif",
-      "s_yasin_malam_jumat": "aktif",
+      "s_tarhim_jumat": "paksa_nyala",
+      "s_yasin_malam_jumat": "paksa_nyala",
       "s_buka_puasa": "aktif",
       "s_marbot": "aktif",
       "s_kehatihatian": "aktif",
@@ -103,17 +103,17 @@
     "jadwalRutinan": [
       {
         "id": "kalimat_1798008460453",
-        "nama": "Rangkaian subuh.",
+        "nama": "Subuh Lengkap (Ya Arhamar Rahimin, Murottal & Tarhim)",
         "aktif": true,
         "modeWaktu": "relatif",
         "jam": "",
         "jamSelesai": "",
         "jangkarWaktu": "subuh",
         "arah": "sebelum",
-        "offsetMenit": 10,
+        "offsetMenit": 25,
         "volumePersen": 100,
         "fadeOutDetik": 3,
-        "batasDurasiMenit": 25,
+        "batasDurasiMenit": 23,
         "hari": [
           0,
           1,
@@ -125,34 +125,26 @@
         ],
         "rantaiAudio": [
           {
-            "tipe": "url",
-            "url": "https:\/\/www.hisnmuslim.com\/audio\/ar\/77.mp3",
-            "judul": "Ashbahna wa ashbahal mulku lillah \/ Amsaina (Dzikir Pagi & Petang)",
-            "durasiDetik": 54
+            "tipe": "aset",
+            "aset": "audio\/Arhamarrohimin Tarhim.ogg",
+            "judul": "Pembuka Fajar: Ya Arhamar Rahimin"
           },
           {
             "tipe": "url",
-            "url": "https:\/\/www.hisnmuslim.com\/audio\/ar\/79.mp3",
-            "judul": "Sayyidul Istighfar (Allahumma anta rabbi...)",
-            "durasiDetik": 27
+            "judul": "Surat 32. As-Sajdah (KH. Muammar ZA (30 Juz, 114 Surat))",
+            "url": "https:\/\/archive.org\/download\/muammar_murottal_first\/MuammarZA_Murottal_032_As_Sajdah.mp3",
+            "surah": 32,
+            "qari": "muammar_za_30juz",
+            "wajibOffline": true
           },
           {
-            "tipe": "everyayah",
-            "judul": "Ayat Kursi (QS. Al-Baqarah: 255) (Syekh Mishary Rashid Al-Afasy)",
-            "surah": 2,
-            "ayatMulai": 255,
-            "ayatSelesai": 255,
-            "qari": "Alafasy_128kbps",
-            "durasiDetik": 6
-          },
-          {
-            "tipe": "asset",
-            "judul": "Tarhim Mahmud Al Hussary",
-            "path": "audio\/Tarhim Mahmud Al Hussary.ogg",
-            "aset": "audio\/Tarhim Mahmud Al Hussary.ogg"
+            "tipe": "aset",
+            "aset": "audio\/Tarhim Mahmud Al Hussary.ogg",
+            "judul": "Tarhim Subuh (Syekh Mahmud Al-Hussary)"
           }
         ],
-        "sumberUrai": "offline"
+        "sumberUrai": "offline",
+        "judul": "Subuh Lengkap (Ya Arhamar Rahimin, Murottal & Tarhim)"
       },
       {
         "id": "bebas_1798112600663",
@@ -220,6 +212,91 @@
             "tipe": "url",
             "url": "https:\/\/archive.org\/download\/SaAdAlGhomidi26DoaSebelumTidur\/Sa_ad%20Al%20Ghomidi%20-%2026%20doa%20sebelum%20tidur.mp3",
             "judul": "26 doa sebelum tidur"
+          }
+        ]
+      },
+      {
+        "id": "takmir_bakda_subuh_1798159899621",
+        "nama": "Bakda Subuh & Dzikir Pagi Otomatis",
+        "judul": "Bakda Subuh & Dzikir Pagi Otomatis",
+        "aktif": true,
+        "modeWaktu": "relatif",
+        "jangkarWaktu": "subuh",
+        "arah": "sesudah",
+        "offsetMenit": 25,
+        "batasDurasiMenit": 12,
+        "fadeOutDetik": 3,
+        "hari": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "rantaiAudio": [
+          {
+            "tipe": "url",
+            "judul": "Dzikir Pagi Ashbahna wa Ashbahal Mulku Lillah",
+            "url": "https:\/\/www.hisnmuslim.com\/audio\/ar\/77.mp3",
+            "wajibOffline": true
+          },
+          {
+            "tipe": "url",
+            "judul": "Doa Pagi Mohon Ilmu Bermanfaat & Rezeki Halal",
+            "url": "https:\/\/www.hisnmuslim.com\/audio\/ar\/95.mp3",
+            "wajibOffline": true
+          }
+        ]
+      },
+      {
+        "id": "tpl_malam_jumat_muammar_1798160804801",
+        "aktif": true,
+        "simpanOffline": true,
+        "volumePersen": 0,
+        "fadeOutDetik": 3,
+        "jamSelesai": "",
+        "nama": "Malam Jumat: Yasin & Al-Kahfi (KH. Muammar ZA)",
+        "judul": "Malam Jumat: Yasin & Al-Kahfi (KH. Muammar ZA)",
+        "modeWaktu": "relatif",
+        "jangkarWaktu": "maghrib",
+        "arah": "sebelum",
+        "offsetMenit": 25,
+        "batasDurasiMenit": 23,
+        "hari": [
+          4
+        ],
+        "rantaiAudio": [
+          {
+            "tipe": "url",
+            "judul": "Surat 36. Yasin (KH. Muammar ZA (30 Juz, 114 Surat))",
+            "url": "https:\/\/archive.org\/download\/muammar_murottal_first\/MuammarZA_Murottal_036_Yasin.mp3",
+            "surah": 36,
+            "qari": "muammar_za_30juz"
+          },
+          {
+            "tipe": "url",
+            "judul": "Surat 18. Al-Kahfi (KH. Muammar ZA (30 Juz, 114 Surat))",
+            "url": "https:\/\/archive.org\/download\/muammar_murottal_first\/MuammarZA_Murottal_018_Al_Kahfi.mp3",
+            "surah": 18,
+            "qari": "muammar_za_30juz"
+          }
+        ],
+        "rangkaian": [
+          {
+            "tipe": "url",
+            "judul": "Surat 36. Yasin (KH. Muammar ZA (30 Juz, 114 Surat))",
+            "url": "https:\/\/archive.org\/download\/muammar_murottal_first\/MuammarZA_Murottal_036_Yasin.mp3",
+            "surah": 36,
+            "qari": "muammar_za_30juz"
+          },
+          {
+            "tipe": "url",
+            "judul": "Surat 18. Al-Kahfi (KH. Muammar ZA (30 Juz, 114 Surat))",
+            "url": "https:\/\/archive.org\/download\/muammar_murottal_first\/MuammarZA_Murottal_018_Al_Kahfi.mp3",
+            "surah": 18,
+            "qari": "muammar_za_30juz"
           }
         ]
       }
