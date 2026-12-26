@@ -1,17 +1,17 @@
 {
-  "waktuCekWib": "2026-12-26 06:17 WIB",
+  "waktuCekWib": "2026-12-26 09:32 WIB",
   "totalAudioOnline": 30,
   "audioSehat": 27,
   "audioMati": 3,
   "daftarMati": [
     {
-      "judul": "Surat 36. Yasin (KH. Muammar ZA (30 Juz, 114 Surat))",
-      "url": "https://archive.org/download/muammar_murottal_first/MuammarZA_Murottal_036_Yasin.mp3",
+      "judul": "Surat 32. As-Sajdah (KH. Muammar ZA (30 Juz, 114 Surat))",
+      "url": "https://archive.org/download/muammar_murottal_first/MuammarZA_Murottal_032_As_Sajdah.mp3",
       "kode": 0
     },
     {
-      "judul": "Surat 32. As-Sajdah (KH. Muammar ZA (30 Juz, 114 Surat))",
-      "url": "https://archive.org/download/muammar_murottal_first/MuammarZA_Murottal_032_As_Sajdah.mp3",
+      "judul": "Surat 36. Yasin (KH. Muammar ZA (30 Juz, 114 Surat))",
+      "url": "https://archive.org/download/muammar_murottal_first/MuammarZA_Murottal_036_Yasin.mp3",
       "kode": 0
     },
     {
@@ -23,5 +23,5 @@
   "totalWajibOffline": 3,
   "estimasiWajibMb": 1.3,
   "acaraKedaluwarsaDibersihkan": 0,
-  "ringkasan": "Patroli 06:17 WIB: 27 dari 30 audio sehat, 3 mati, 3 Wajib Offline (1.3 MB), 0 acara lewat dibersihkan."
+  "ringkasan": "Patroli 09:32 WIB: 27 dari 30 audio sehat, 3 mati, 3 Wajib Offline (1.3 MB), 0 acara lewat dibersihkan."
 }
