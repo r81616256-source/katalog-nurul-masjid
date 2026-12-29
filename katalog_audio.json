@@ -29,7 +29,7 @@
   "ceramah_kajian": [],
   "_sinkronAdminV99": {
     "versi": 4,
-    "diperbaruiMs": 1798545404190,
+    "diperbaruiMs": 1798545918060,
     "jedaSemuaRutinanAdmin": false,
     "kontrolPusat": {
       "s_arham": "aktif",
@@ -104,7 +104,7 @@
       {
         "id": "kalimat_1798008460453",
         "nama": "Subuh Lengkap (Ya Arhamar Rahimin, Murottal & Tarhim)",
-        "aktif": true,
+        "aktif": false,
         "modeWaktu": "relatif",
         "jam": "",
         "jamSelesai": "",
@@ -174,7 +174,7 @@
         "id": "bebas_1798112600663",
         "nama": "doa malam",
         "judul": "doa malam",
-        "aktif": true,
+        "aktif": false,
         "simpanOffline": true,
         "modeWaktu": "jam",
         "jam": "20:10",
@@ -224,7 +224,7 @@
         "id": "bebas_1798113906472",
         "nama": "doa tidurDoa Sebelum Tidur",
         "judul": "doa tidurDoa Sebelum Tidur",
-        "aktif": true,
+        "aktif": false,
         "simpanOffline": true,
         "modeWaktu": "jam",
         "jam": "21:00",
@@ -263,7 +263,7 @@
         "id": "takmir_bakda_subuh_1798159899621",
         "nama": "Bakda Subuh & Dzikir Pagi Otomatis",
         "judul": "Bakda Subuh & Dzikir Pagi Otomatis",
-        "aktif": true,
+        "aktif": false,
         "modeWaktu": "relatif",
         "jangkarWaktu": "subuh",
         "arah": "sesudah",
@@ -310,7 +310,7 @@
       },
       {
         "id": "tpl_malam_jumat_muammar_1798160804801",
-        "aktif": true,
+        "aktif": false,
         "simpanOffline": true,
         "volumePersen": 0,
         "fadeOutDetik": 3,
@@ -1222,6 +1222,7 @@
       ],
       "heningMulai": 22,
       "heningSelesai": 4
-    }
+    },
+    "autoKelolaRobot": false
   }
 }
