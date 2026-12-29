@@ -1,27 +1,23 @@
 {
-  "waktuCekWib": "2026-12-29 11:21 WIB",
-  "totalAudioOnline": 30,
-  "audioSehat": 27,
-  "audioMati": 3,
-  "daftarMati": [
-    {
-      "judul": "Surat 32. As-Sajdah (KH. Muammar ZA (30 Juz, 114 Surat))",
-      "url": "https://archive.org/download/muammar_murottal_first/MuammarZA_Murottal_032_As_Sajdah.mp3",
-      "kode": 0
-    },
-    {
-      "judul": "Surat 36. Yasin (KH. Muammar ZA (30 Juz, 114 Surat))",
-      "url": "https://archive.org/download/muammar_murottal_first/MuammarZA_Murottal_036_Yasin.mp3",
-      "kode": 0
-    },
-    {
-      "judul": "Surat 56. Al-Waqi'ah (KH. Muammar ZA (30 Juz, 114 Surat))",
-      "url": "https://archive.org/download/muammar_murottal_first/MuammarZA_Murottal_056_Al_Waqiah.mp3",
-      "kode": 0
-    }
+  "status_singkat": "Semua sehat (29 tautan dicek, kuota offline 0.0 MB aman, 0 jadwal lewat dibersihkan).",
+  "waktu_patroli_wib": "2026-12-29 18:56 WIB",
+  "total_tautan_dicek": 29,
+  "tautan_mati_diganti_offline": 0,
+  "rangkaian_kosong_diperbaiki": 0,
+  "jadwal_malam_dikunci_offline": 0,
+  "jadwal_sekali_jalan_kedaluwarsa_dihapus": 0,
+  "estimasi_kuota_wajib_offline_mb": 0.0,
+  "kuota_aman": true,
+  "profil_html_sehat": true,
+  "catatan_aksi": [],
+  "perubahan_disimpan": false,
+  "masalah_simulasi": [
+    "UMUM: durasi Subuh Lengkap (Ya Arhamar Rahimin, Murottal & Tarhim) belum terukur",
+    "MASJID01: Pra-Subuh (Tarhim Penutup) terpotong batas durasi",
+    "ID jadwal ganda pola_sholat_subuh pada MASRAGIL dan MASJID01",
+    "MASJID01: durasi Pola Subuh: Doa lalu Murottal lalu Tarhim belum terukur",
+    "MASJID01: Pola Subuh: Doa lalu Murottal lalu Tarhim terlalu dekat atau menabrak adzan subuh",
+    "MASJID01: Pola Subuh: Doa lalu Murottal lalu Tarhim bertabrakan dengan Pra-Subuh (Murottal / Sholawat)"
   ],
-  "totalWajibOffline": 3,
-  "estimasiWajibMb": 1.3,
-  "acaraKedaluwarsaDibersihkan": 0,
-  "ringkasan": "Patroli 11:21 WIB: 27 dari 30 audio sehat, 3 mati, 3 Wajib Offline (1.3 MB), 0 acara lewat dibersihkan."
+  "narasi_suara_harian": "Laporan robot takmir pukul 18 lewat 56 menit. Tidak ada perubahan yang disimpan. Ada 6 hal yang perlu diperiksa. Yang pertama, UMUM: durasi Subuh Lengkap (Ya Arhamar Rahimin, Murottal & Tarhim) belum terukur."
 }
