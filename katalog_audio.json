@@ -29,7 +29,7 @@
   "ceramah_kajian": [],
   "_sinkronAdminV99": {
     "versi": 4,
-    "diperbaruiMs": 1798619160868,
+    "diperbaruiMs": 1798620403184,
     "jedaSemuaRutinanAdmin": false,
     "kontrolPusat": {
       "s_arham": "aktif",
@@ -866,8 +866,8 @@
           "s_jam": "ikuti",
           "s_preterbit": "ikuti",
           "s_terbit": "ikuti",
-          "s_dhuha": "aktif",
-          "s_dzikir_pagi": "aktif",
+          "s_dhuha": "nonaktif",
+          "s_dzikir_pagi": "nonaktif",
           "s_dzikir_petang": "ikuti",
           "s_imsak": "ikuti",
           "s_istiwa": "ikuti",
