@@ -29,7 +29,7 @@
   "ceramah_kajian": [],
   "_sinkronAdminV99": {
     "versi": 4,
-    "diperbaruiMs": 1798620403184,
+    "diperbaruiMs": 1798620552304,
     "jedaSemuaRutinanAdmin": false,
     "kontrolPusat": {
       "s_arham": "aktif",
@@ -815,7 +815,7 @@
             "id": "bebas_1798079435344",
             "nama": "Doa Sebelum Tidur",
             "judul": "Doa Sebelum Tidur",
-            "aktif": true,
+            "aktif": false,
             "simpanOffline": true,
             "modeWaktu": "jam",
             "jam": "21:30",
